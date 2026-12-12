@@ -5,7 +5,7 @@
 - CHATY Aloys – login : `e94987u`
 
 ## Infos utiles
-- Le fichier `testpersonne.txt` se trouve dans le dossier `ressources`
+- Le fichier `testpersonne.txt` se trouve dans le dossier `sql`
 - MySQL lancé sur `127.0.0.1:3306`
 - Une base `testpersonne` déjà créée :
   `CREATE DATABASE testpersonne;`
